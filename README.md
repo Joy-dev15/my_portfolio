@@ -102,5 +102,4 @@ The portfolio serves as my personal developer space for presenting selected work
 
 ## Connect
 
-- **GitHub:** [Joy-dev15](https://github.com/Joy-dev15)
 - **TikTok:** [@joy.fullstackdeveloper](https://tiktok.com/@joy.fullstackdeveloper)
