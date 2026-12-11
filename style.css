@@ -1871,6 +1871,9 @@ textarea:focus-visible {
 
     .hero-note {
         margin-top: 25px;
+        width: 100%;
+        font-size: 8px;
+        line-height: 1.6;
     }
 
     .portrait-stage {
@@ -1907,7 +1910,7 @@ textarea:focus-visible {
     }
 
     .scroll-cue {
-        bottom: 15px;
+        display: none;
     }
 
     .section-padding {
